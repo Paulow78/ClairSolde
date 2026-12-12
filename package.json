@@ -1,0 +1,37 @@
+{
+  "name": "clairsolde",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Application bancaire 100% locale : analyse de relevés PDF/images, synthèse, comptes de dépôts, Livret A, crédit immo, prêt étudiant et conseils personnalisés.",
+  "scripts": {
+    "sync-assets": "node scripts/sync-offline-assets.mjs",
+    "predev": "node scripts/sync-offline-assets.mjs",
+    "prebuild": "node scripts/sync-offline-assets.mjs",
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/plus-jakarta-sans": "^5.3.1",
+    "@tesseract.js-data/fra": "^1.0.0",
+    "jspdf": "^4.2.1",
+    "lucide-react": "^1.91.0",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tesseract.js": "^7.0.0",
+    "tesseract.js-core": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  }
+}
